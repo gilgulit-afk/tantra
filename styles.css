@@ -844,3 +844,9 @@ html:not(.js) .reveal{opacity:1;transform:none;}
 @media (prefers-reduced-motion:reduce){
   .voices__track{scroll-behavior:auto;}
 }
+
+/* past / sold-out date (29.11.2026) */
+.slot--past{cursor:default;pointer-events:none;opacity:.7;}
+.slot--past:hover{transform:none;}
+.slot--past .slot__cta{border-style:dashed;}
+.spot--past{opacity:.8;}
